@@ -1,0 +1,5 @@
+langgraph>=0.2
+pytest>=8
+
+# Optional, only for `--extractor claude`:
+# anthropic
