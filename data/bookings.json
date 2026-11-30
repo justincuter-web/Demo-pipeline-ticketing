@@ -1,0 +1,499 @@
+{
+  "NL-29772": {
+    "passenger": "Irene Rossi",
+    "travel_date": "2026-10-24",
+    "fare": 18.5,
+    "delay_minutes": 72,
+    "compensated": false
+  },
+  "NL-21265": {
+    "passenger": "Oskar Brandt",
+    "travel_date": "2026-10-25",
+    "fare": 18.5,
+    "delay_minutes": 71,
+    "compensated": false
+  },
+  "NL-92657": {
+    "passenger": "Marco Sala",
+    "travel_date": "2026-10-31",
+    "fare": 18.5,
+    "delay_minutes": 65,
+    "compensated": false
+  },
+  "NL-80868": {
+    "passenger": "Tomas Moreau",
+    "travel_date": "2026-10-14",
+    "fare": 59.9,
+    "delay_minutes": 83,
+    "compensated": false
+  },
+  "NL-22770": {
+    "passenger": "Lena Rossi",
+    "travel_date": "2026-11-05",
+    "fare": 59.9,
+    "delay_minutes": 123,
+    "compensated": false
+  },
+  "NL-86750": {
+    "passenger": "Clara Petrov",
+    "travel_date": "2026-11-07",
+    "fare": 36.0,
+    "delay_minutes": 161,
+    "compensated": false
+  },
+  "NL-85290": {
+    "passenger": "Pavel Duran",
+    "travel_date": "2026-10-10",
+    "fare": 36.0,
+    "delay_minutes": 117,
+    "compensated": false
+  },
+  "NL-64804": {
+    "passenger": "Jonas Hahn",
+    "travel_date": "2026-11-01",
+    "fare": 24.0,
+    "delay_minutes": 113,
+    "compensated": false
+  },
+  "NL-55898": {
+    "passenger": "Milan Koch",
+    "travel_date": "2026-11-08",
+    "fare": 18.5,
+    "delay_minutes": 180,
+    "compensated": false
+  },
+  "NL-50580": {
+    "passenger": "Clara Moreau",
+    "travel_date": "2026-10-20",
+    "fare": 78.0,
+    "delay_minutes": 173,
+    "compensated": false
+  },
+  "NL-32026": {
+    "passenger": "Tomas Duran",
+    "travel_date": "2026-11-05",
+    "fare": 18.5,
+    "delay_minutes": 158,
+    "compensated": false
+  },
+  "NL-61242": {
+    "passenger": "Milan Novak",
+    "travel_date": "2026-10-29",
+    "fare": 24.0,
+    "delay_minutes": 111,
+    "compensated": false
+  },
+  "NL-66429": {
+    "passenger": "Marta Brandt",
+    "travel_date": "2026-11-05",
+    "fare": 36.0,
+    "delay_minutes": 173,
+    "compensated": false
+  },
+  "NL-29830": {
+    "passenger": "David Lind",
+    "travel_date": "2026-10-21",
+    "fare": 18.5,
+    "delay_minutes": 166,
+    "compensated": false
+  },
+  "NL-29094": {
+    "passenger": "Oskar Petrov",
+    "travel_date": "2026-10-13",
+    "fare": 59.9,
+    "delay_minutes": 100,
+    "compensated": false
+  },
+  "NL-99204": {
+    "passenger": "Irene Sala",
+    "travel_date": "2026-11-02",
+    "fare": 42.0,
+    "delay_minutes": 73,
+    "compensated": false
+  },
+  "NL-18827": {
+    "passenger": "Elena Koch",
+    "travel_date": "2026-11-03",
+    "fare": 24.0,
+    "delay_minutes": 103,
+    "compensated": false
+  },
+  "NL-29826": {
+    "passenger": "Tomas Petrov",
+    "travel_date": "2026-11-18",
+    "fare": 59.9,
+    "delay_minutes": 69,
+    "compensated": false
+  },
+  "NL-93153": {
+    "passenger": "Marta Petrov",
+    "travel_date": "2026-10-24",
+    "fare": 59.9,
+    "delay_minutes": 120,
+    "compensated": false
+  },
+  "NL-72966": {
+    "passenger": "Milan Moreau",
+    "travel_date": "2026-11-10",
+    "fare": 18.5,
+    "delay_minutes": 73,
+    "compensated": false
+  },
+  "NL-31160": {
+    "passenger": "Anna Costa",
+    "travel_date": "2026-11-04",
+    "fare": 59.9,
+    "delay_minutes": 52,
+    "compensated": false
+  },
+  "NL-21928": {
+    "passenger": "Marta Petrov",
+    "travel_date": "2026-11-09",
+    "fare": 24.0,
+    "delay_minutes": 37,
+    "compensated": false
+  },
+  "NL-39234": {
+    "passenger": "Elena Lind",
+    "travel_date": "2026-10-28",
+    "fare": 42.0,
+    "delay_minutes": 37,
+    "compensated": false
+  },
+  "NL-13798": {
+    "passenger": "Anna Varga",
+    "travel_date": "2026-11-03",
+    "fare": 42.0,
+    "delay_minutes": 52,
+    "compensated": false
+  },
+  "NL-55812": {
+    "passenger": "Luca Novak",
+    "travel_date": "2026-11-22",
+    "fare": 24.0,
+    "delay_minutes": 45,
+    "compensated": false
+  },
+  "NL-91797": {
+    "passenger": "Anna Duran",
+    "travel_date": "2026-11-04",
+    "fare": 78.0,
+    "delay_minutes": 50,
+    "compensated": false
+  },
+  "NL-36125": {
+    "passenger": "Milan Weiss",
+    "travel_date": "2026-10-23",
+    "fare": 42.0,
+    "delay_minutes": 32,
+    "compensated": false
+  },
+  "NL-21130": {
+    "passenger": "Jonas Weiss",
+    "travel_date": "2026-11-12",
+    "fare": 24.0,
+    "delay_minutes": 48,
+    "compensated": false
+  },
+  "NL-88101": {
+    "passenger": "Milan Petrov",
+    "travel_date": "2026-11-02",
+    "fare": 24.0,
+    "delay_minutes": 34,
+    "compensated": false
+  },
+  "NL-28251": {
+    "passenger": "Oskar Costa",
+    "travel_date": "2026-11-16",
+    "fare": 24.0,
+    "delay_minutes": 36,
+    "compensated": false
+  },
+  "NL-86865": {
+    "passenger": "Nina Varga",
+    "travel_date": "2026-11-11",
+    "fare": 59.9,
+    "delay_minutes": 34,
+    "compensated": false
+  },
+  "NL-96831": {
+    "passenger": "Oskar Marin",
+    "travel_date": "2026-11-10",
+    "fare": 59.9,
+    "delay_minutes": 46,
+    "compensated": false
+  },
+  "NL-34000": {
+    "passenger": "Anna Marin",
+    "travel_date": "2026-11-20",
+    "fare": 24.0,
+    "delay_minutes": 49,
+    "compensated": false
+  },
+  "NL-99434": {
+    "passenger": "Milan Berg",
+    "travel_date": "2026-11-09",
+    "fare": 59.9,
+    "delay_minutes": 36,
+    "compensated": false
+  },
+  "NL-69267": {
+    "passenger": "Anna Novak",
+    "travel_date": "2026-11-06",
+    "fare": 42.0,
+    "delay_minutes": 24,
+    "compensated": false
+  },
+  "NL-46331": {
+    "passenger": "Clara Duran",
+    "travel_date": "2026-11-15",
+    "fare": 59.9,
+    "delay_minutes": 13,
+    "compensated": false
+  },
+  "NL-68658": {
+    "passenger": "Sofia Brandt",
+    "travel_date": "2026-11-14",
+    "fare": 18.5,
+    "delay_minutes": 7,
+    "compensated": false
+  },
+  "NL-19584": {
+    "passenger": "Elena Moreau",
+    "travel_date": "2026-10-20",
+    "fare": 18.5,
+    "delay_minutes": 25,
+    "compensated": false
+  },
+  "NL-43175": {
+    "passenger": "Sofia Koch",
+    "travel_date": "2026-10-12",
+    "fare": 24.0,
+    "delay_minutes": 20,
+    "compensated": false
+  },
+  "NL-66560": {
+    "passenger": "Irene Hahn",
+    "travel_date": "2026-10-30",
+    "fare": 42.0,
+    "delay_minutes": 7,
+    "compensated": false
+  },
+  "NL-54299": {
+    "passenger": "Clara Koch",
+    "travel_date": "2026-10-31",
+    "fare": 78.0,
+    "delay_minutes": 21,
+    "compensated": false
+  },
+  "NL-18426": {
+    "passenger": "Tomas Lind",
+    "travel_date": "2026-11-14",
+    "fare": 18.5,
+    "delay_minutes": 6,
+    "compensated": false
+  },
+  "NL-26981": {
+    "passenger": "Oskar Varga",
+    "travel_date": "2026-11-04",
+    "fare": 42.0,
+    "delay_minutes": 21,
+    "compensated": false
+  },
+  "NL-52866": {
+    "passenger": "Lena Varga",
+    "travel_date": "2026-10-31",
+    "fare": 18.5,
+    "delay_minutes": 7,
+    "compensated": false
+  },
+  "NL-21608": {
+    "passenger": "Marta Novak",
+    "travel_date": "2026-11-13",
+    "fare": 59.9,
+    "delay_minutes": 93,
+    "compensated": false
+  },
+  "NL-82491": {
+    "passenger": "Oskar Varga",
+    "travel_date": "2026-11-06",
+    "fare": 59.9,
+    "delay_minutes": 65,
+    "compensated": false
+  },
+  "NL-44327": {
+    "passenger": "Marco Weiss",
+    "travel_date": "2026-10-27",
+    "fare": 24.0,
+    "delay_minutes": 132,
+    "compensated": false
+  },
+  "NL-68417": {
+    "passenger": "Jonas Varga",
+    "travel_date": "2026-11-09",
+    "fare": 36.0,
+    "delay_minutes": 37,
+    "compensated": false
+  },
+  "NL-72227": {
+    "passenger": "David Koch",
+    "travel_date": "2026-10-26",
+    "fare": 18.5,
+    "delay_minutes": 119,
+    "compensated": false
+  },
+  "NL-61522": {
+    "passenger": "Pavel Costa",
+    "travel_date": "2026-11-07",
+    "fare": 24.0,
+    "delay_minutes": 128,
+    "compensated": false
+  },
+  "NL-55554": {
+    "passenger": "Marco Marin",
+    "travel_date": "2026-11-10",
+    "fare": 18.5,
+    "delay_minutes": 90,
+    "compensated": false
+  },
+  "NL-21073": {
+    "passenger": "Irene Moreau",
+    "travel_date": "2026-10-25",
+    "fare": 59.9,
+    "delay_minutes": 93,
+    "compensated": false
+  },
+  "NL-45263": {
+    "passenger": "Clara Keller",
+    "travel_date": "2026-10-25",
+    "fare": 36.0,
+    "delay_minutes": 66,
+    "compensated": false
+  },
+  "NL-38556": {
+    "passenger": "Luca Weiss",
+    "travel_date": "2026-10-30",
+    "fare": 18.5,
+    "delay_minutes": 70,
+    "compensated": false
+  },
+  "NL-76156": {
+    "passenger": "Anna Novak",
+    "travel_date": "2026-11-05",
+    "fare": 36.0,
+    "delay_minutes": 40,
+    "compensated": false
+  },
+  "NL-92532": {
+    "passenger": "David Novak",
+    "travel_date": "2026-10-24",
+    "fare": 59.9,
+    "delay_minutes": 119,
+    "compensated": false
+  },
+  "NL-47247": {
+    "passenger": "Sofia Rossi",
+    "travel_date": "2026-10-19",
+    "fare": 78.0,
+    "delay_minutes": 124,
+    "compensated": false
+  },
+  "NL-14084": {
+    "passenger": "Marco Marin",
+    "travel_date": "2026-10-22",
+    "fare": 78.0,
+    "delay_minutes": 106,
+    "compensated": false
+  },
+  "NL-44575": {
+    "passenger": "Anna Koch",
+    "travel_date": "2026-10-23",
+    "fare": 18.5,
+    "delay_minutes": 46,
+    "compensated": false
+  },
+  "NL-77703": {
+    "passenger": "Pavel Koch",
+    "travel_date": "2026-09-22",
+    "fare": 42.0,
+    "delay_minutes": 60,
+    "compensated": false
+  },
+  "NL-71989": {
+    "passenger": "Anna Moreau",
+    "travel_date": "2026-09-27",
+    "fare": 42.0,
+    "delay_minutes": 69,
+    "compensated": false
+  },
+  "NL-37618": {
+    "passenger": "Lena Novak",
+    "travel_date": "2026-09-10",
+    "fare": 24.0,
+    "delay_minutes": 51,
+    "compensated": false
+  },
+  "NL-57865": {
+    "passenger": "David Duran",
+    "travel_date": "2026-09-18",
+    "fare": 42.0,
+    "delay_minutes": 97,
+    "compensated": false
+  },
+  "NL-49577": {
+    "passenger": "Sofia Brandt",
+    "travel_date": "2026-09-27",
+    "fare": 36.0,
+    "delay_minutes": 35,
+    "compensated": false
+  },
+  "NL-54338": {
+    "passenger": "Irene Berg",
+    "travel_date": "2026-11-02",
+    "fare": 24.0,
+    "delay_minutes": 72,
+    "compensated": true
+  },
+  "NL-18516": {
+    "passenger": "Irene Sala",
+    "travel_date": "2026-11-09",
+    "fare": 59.9,
+    "delay_minutes": 131,
+    "compensated": true
+  },
+  "NL-16326": {
+    "passenger": "Marta Berg",
+    "travel_date": "2026-11-06",
+    "fare": 18.5,
+    "delay_minutes": 66,
+    "compensated": true
+  },
+  "NL-76972": {
+    "passenger": "Nina Costa",
+    "travel_date": "2026-10-31",
+    "fare": 36.0,
+    "delay_minutes": 115,
+    "compensated": true
+  },
+  "NL-64248": {
+    "passenger": "Elena Sala",
+    "travel_date": "2026-11-02",
+    "fare": 36.0,
+    "delay_minutes": 70,
+    "compensated": false
+  },
+  "NL-75981": {
+    "passenger": "Elena Novak",
+    "travel_date": "2026-10-28",
+    "fare": 36.0,
+    "delay_minutes": 92,
+    "compensated": false
+  },
+  "NL-12858": {
+    "passenger": "Sofia Rossi",
+    "travel_date": "2026-10-18",
+    "fare": 42.0,
+    "delay_minutes": 110,
+    "compensated": false
+  }
+}

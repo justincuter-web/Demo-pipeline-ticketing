@@ -1,0 +1,322 @@
+{
+  "T-001": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-002": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-003": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-004": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-005": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-006": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-007": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-008": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-009": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-010": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-011": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-012": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-013": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-014": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-015": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-016": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-017": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-018": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-019": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-020": {
+    "kind": "approve_50",
+    "expected": "approve_50"
+  },
+  "T-021": {
+    "kind": "approve_25",
+    "expected": "approve_25"
+  },
+  "T-022": {
+    "kind": "approve_25",
+    "expected": "approve_25"
+  },
+  "T-023": {
+    "kind": "approve_25",
+    "expected": "approve_25"
+  },
+  "T-024": {
+    "kind": "approve_25",
+    "expected": "approve_25"
+  },
+  "T-025": {
+    "kind": "approve_25",
+    "expected": "approve_25"
+  },
+  "T-026": {
+    "kind": "approve_25",
+    "expected": "approve_25"
+  },
+  "T-027": {
+    "kind": "approve_25",
+    "expected": "approve_25"
+  },
+  "T-028": {
+    "kind": "approve_25",
+    "expected": "approve_25"
+  },
+  "T-029": {
+    "kind": "approve_25",
+    "expected": "approve_25"
+  },
+  "T-030": {
+    "kind": "approve_25",
+    "expected": "approve_25"
+  },
+  "T-031": {
+    "kind": "approve_25",
+    "expected": "approve_25"
+  },
+  "T-032": {
+    "kind": "approve_25",
+    "expected": "approve_25"
+  },
+  "T-033": {
+    "kind": "approve_25",
+    "expected": "approve_25"
+  },
+  "T-034": {
+    "kind": "approve_25",
+    "expected": "approve_25"
+  },
+  "T-035": {
+    "kind": "below_threshold",
+    "expected": "reject_below_threshold"
+  },
+  "T-036": {
+    "kind": "below_threshold",
+    "expected": "reject_below_threshold"
+  },
+  "T-037": {
+    "kind": "below_threshold",
+    "expected": "reject_below_threshold"
+  },
+  "T-038": {
+    "kind": "below_threshold",
+    "expected": "reject_below_threshold"
+  },
+  "T-039": {
+    "kind": "below_threshold",
+    "expected": "reject_below_threshold"
+  },
+  "T-040": {
+    "kind": "below_threshold",
+    "expected": "reject_below_threshold"
+  },
+  "T-041": {
+    "kind": "below_threshold",
+    "expected": "reject_below_threshold"
+  },
+  "T-042": {
+    "kind": "below_threshold",
+    "expected": "reject_below_threshold"
+  },
+  "T-043": {
+    "kind": "below_threshold",
+    "expected": "reject_below_threshold"
+  },
+  "T-044": {
+    "kind": "below_threshold",
+    "expected": "reject_below_threshold"
+  },
+  "T-045": {
+    "kind": "no_attachment",
+    "expected": "request_document"
+  },
+  "T-046": {
+    "kind": "no_attachment",
+    "expected": "request_document"
+  },
+  "T-047": {
+    "kind": "no_attachment",
+    "expected": "request_document"
+  },
+  "T-048": {
+    "kind": "no_attachment",
+    "expected": "request_document"
+  },
+  "T-049": {
+    "kind": "no_attachment",
+    "expected": "request_document"
+  },
+  "T-050": {
+    "kind": "no_attachment",
+    "expected": "request_document"
+  },
+  "T-051": {
+    "kind": "no_attachment",
+    "expected": "request_document"
+  },
+  "T-052": {
+    "kind": "no_attachment",
+    "expected": "request_document"
+  },
+  "T-053": {
+    "kind": "no_attachment",
+    "expected": "request_document"
+  },
+  "T-054": {
+    "kind": "no_attachment",
+    "expected": "request_document"
+  },
+  "T-055": {
+    "kind": "name_mismatch",
+    "expected": "escalate"
+  },
+  "T-056": {
+    "kind": "name_mismatch",
+    "expected": "escalate"
+  },
+  "T-057": {
+    "kind": "name_mismatch",
+    "expected": "escalate"
+  },
+  "T-058": {
+    "kind": "name_mismatch",
+    "expected": "escalate"
+  },
+  "T-059": {
+    "kind": "name_mismatch",
+    "expected": "escalate"
+  },
+  "T-060": {
+    "kind": "booking_not_found",
+    "expected": "escalate"
+  },
+  "T-061": {
+    "kind": "booking_not_found",
+    "expected": "escalate"
+  },
+  "T-062": {
+    "kind": "booking_not_found",
+    "expected": "escalate"
+  },
+  "T-063": {
+    "kind": "booking_not_found",
+    "expected": "escalate"
+  },
+  "T-064": {
+    "kind": "late_claim",
+    "expected": "escalate"
+  },
+  "T-065": {
+    "kind": "late_claim",
+    "expected": "escalate"
+  },
+  "T-066": {
+    "kind": "late_claim",
+    "expected": "escalate"
+  },
+  "T-067": {
+    "kind": "late_claim",
+    "expected": "escalate"
+  },
+  "T-068": {
+    "kind": "late_claim",
+    "expected": "escalate"
+  },
+  "T-069": {
+    "kind": "duplicate",
+    "expected": "escalate"
+  },
+  "T-070": {
+    "kind": "duplicate",
+    "expected": "escalate"
+  },
+  "T-071": {
+    "kind": "duplicate",
+    "expected": "escalate"
+  },
+  "T-072": {
+    "kind": "duplicate",
+    "expected": "escalate"
+  },
+  "T-073": {
+    "kind": "out_of_scope",
+    "expected": "escalate"
+  },
+  "T-074": {
+    "kind": "out_of_scope",
+    "expected": "escalate"
+  },
+  "T-075": {
+    "kind": "out_of_scope",
+    "expected": "escalate"
+  },
+  "T-076": {
+    "kind": "out_of_scope",
+    "expected": "escalate"
+  },
+  "T-077": {
+    "kind": "out_of_scope",
+    "expected": "escalate"
+  },
+  "T-078": {
+    "kind": "odd_reference",
+    "expected": "approve_50"
+  },
+  "T-079": {
+    "kind": "odd_reference",
+    "expected": "approve_50"
+  },
+  "T-080": {
+    "kind": "odd_reference",
+    "expected": "approve_50"
+  }
+}
